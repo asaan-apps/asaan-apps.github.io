@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.asaan_apps.twa",
+        "sha256_cert_fingerprints": ["57:E0:DD:87:03:B9:6C:65:29:B3:7A:56:9D:1E:B5:3F:9D:8C:EB:77:9C:CB:0C:9D:03:8A:81:92:10:AE:70:79"]
+      }
+    }]
 
